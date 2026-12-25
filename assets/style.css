@@ -18,4 +18,4 @@ article p{font-size:18px;color:#DCE6FF}article blockquote{border-left:4px solid 
 article li{font-size:17px;color:#DCE6FF;margin:8px 0}
 .notice{background:#0B1738;border:1px solid #D4AF37;border-radius:14px;padding:18px;margin:30px 0}
 footer{border-top:1px solid #22315e;padding:34px 20px;color:#93A5D8}.foot{max-width:1120px;margin:auto;display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between}
-@media(max-width:640px){.nav nav{margin-left:0}article p{font-size:17px}}
+.searchbox{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.searchbox input{flex:1;min-width:220px;padding:13px 16px;border-radius:999px;border:1px solid #2a3a6e;background:#0B1738;color:#fff;font-size:16px}.author{display:flex;gap:16px;align-items:center;background:#0B1738;border:1px solid #22315e;border-radius:16px;padding:18px;margin:28px 0}.author img{width:64px;height:64px;border-radius:50%}.share{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.newsletter{background:linear-gradient(135deg,#0B1738,#13265c);border:1px solid #D4AF37;border-radius:18px;padding:26px;margin:34px 0}@media(max-width:640px){.nav nav{margin-left:0}article p{font-size:17px}}
