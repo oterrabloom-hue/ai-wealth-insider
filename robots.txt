@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oterrabloom-hue.github.io/ai-wealth-insider/sitemap.xml
